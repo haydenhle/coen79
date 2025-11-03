@@ -1,0 +1,20 @@
+Edge Cases
+	insert()
+		add too many
+			test for at capacity by adding more than 30.
+	delete()
+		cant find id
+			test by trying to delete an id that isn't within the roster
+		empty
+			test by trying to delete id when roster is empty
+		delete a second time
+			cant find id
+	list()
+		empty
+			List when empty
+			
+General Cases
+	after random inserts and deletes, the list will keep the order
+	after listing, the list will keep the order to insertion
+	
+	
